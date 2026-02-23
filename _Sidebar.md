@@ -12,7 +12,6 @@ Suitable for Markdown-based wikis (GitHub Wiki, MkDocs without fancy nesting, et
   - M1 – Initial concept & manifest (archived)
   - M2 – Early ARMv7 experiments (archived)
   - M3 – Nexus 6 shamu bring-up attempts (archived)
-  - M4 – Last Android-era builds & lessons learned (archived)
   - M5 – Current: PC focus, Debian base, phone deprecation
     - M5 Goals & Timeline
     - Why Deprecate Phone Support
